@@ -1,0 +1,41 @@
+<html>
+
+<head>
+    <title>Match The Cards</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <!--Adding this bit is important if user wants to use
+         jQuery functions such as '.ready'-->
+
+    <script src="Match_Flags.js"></script>
+    <link rel="stylesheet" type="text/css" href="Match_Flags.css">
+
+
+</head>
+
+<body>
+    <h1>Match countries with their flags</h1>
+    <h2>Select a region:</h2>
+    <div id="region-options">
+    </div>
+
+    <div class="grid-options hidden">
+        <!-- we name it hidden as we can use 'grid-option' solely for styling. -->
+        <h3>Select a Board Size: </h3>
+        <label>
+            <input type="radio" id="grid-4x2" name="gridSize" value="4x2">
+            <label for="grid-4x2">4 x 2 </label>
+            <input type="radio" id="grid-4x4" name="gridSize" value="4x4">
+            <label for="grid-4x4">4 x 4 </label>
+            <!--We give the; which will later be functions, a unique id as it makes it alot easier to give that specific function a good style and a logic without making things complicated-->
+    </div>
+    <div id="game-board"></div>
+    <button id="show-answer" class="hidden">Show Answer</button>
+    <div id="answer-container" class="hidden"></div>
+    <p id="match-counter">Matches found:</p>
+    <div id="congrats-message"
+        style="display: none; color: rgb(0, 128, 0); font-weight: bold; text-align: center; margin-top: 20px;">
+    </div>
+
+</body>
+
+</html>

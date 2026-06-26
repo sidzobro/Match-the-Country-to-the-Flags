@@ -1,0 +1,191 @@
+.hidden {
+            display: none;
+        }
+
+        .grid-options {
+            margin-top: 20px;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main container for the game board */
+        #game-board {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .answer-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .answer-box img {
+            width: 50px;
+            height: auto;
+            border: 1px solid #ddd;
+        }
+
+        .answer-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card.match {
+            border: 2px solid green;
+            animation: match-animation 0.5s;
+        }
+
+        .card.no-match {
+            border: 2px solid orange;
+            animation: no-match-animation 0.5s;
+        }
+
+        /* For flag images */
+        .flag {
+            width: 90%;
+            height: auto;
+            max-height: 50px;
+            object-fit: cover;
+        }
+
+        .card .description-box {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        .card .flag {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Description box for country names and capitals */
+        .description-box {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 12px;
+            color: #333;
+        }
+
+        .country-name {
+            font-weight: bold;
+        }
+
+        .capital {
+            color: #666;
+        }
+
+        h1,
+        h2,
+        h3 {
+            text-align: center;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #show-answer {
+            margin-bottom: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #match-counter {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        #answer-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .answer-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .answer-box img {
+            width: 60px;
+            height: auto;
+            margin-bottom: 5px;
+        }
+
+        .answer-box .country-name,
+        .answer-box .capital {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        #congrats-message {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 20px;
+            background-color: #ffffff;
+            color: #fff;
+            font-size: 22px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            width: 300px;
+            z-index: 1000;
+        }
+
+        .grid-options {
+            margin-left: 15px;
+            /* Pushes the entire section to the right */
+        }
+
+        .grid-options label {
+            margin-left: 10px;
+            /* Pushes individual radio button labels to the right */
+        }
